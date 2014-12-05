@@ -1,1 +1,1 @@
-Welcome to the maas-mapping-ios-sdk wiki!
+Welcome to the Mapping SDK Wiki. Please see the sidebar for Wiki Articles
