@@ -1,6 +1,6 @@
 <ul>
 <li><a href="#s">Routing</a></li>
 <ul>
-<li><a href="#">TBD</a></li>
-<li><a href="#">TBD2</a></li>
+<li><a href="#">Between Points Of Interest</a></li>
+<li><a href="#">From Your Current Location</a></li>
 </ul>
