@@ -17,3 +17,15 @@ This method will **only** work with annotations which are within the `mapView.bu
     return matchingAnnotation;
 }
 ````
+
+You can then show a given building annotation like so:
+````objective-c
+...
+// Fetch the appropriate map building annotation
+PWBuildingAnnotation *mapBuildingAnnotation = [self buildingAnnotationWithidentifier:buildingAnnotation.annotationID];
+
+if (mapBuildingAnnotation) {
+    // Show that building annotation on the map
+    [self.mapView showBuildingAnnotation:mapBuildingAnnotation animated:YES];
+}
+````
