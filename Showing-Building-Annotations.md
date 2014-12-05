@@ -1,1 +1,1 @@
-TBD
+Because of how `PWMapView` implements building annotations not all building annotations may be present in `mapView.annotations` at a given point in time.
