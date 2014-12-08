@@ -1,6 +1,6 @@
 ````objective-c
 // To fetch a route between two points of interest, you would call the following method:
-  id<PWAnnotation> end;
+ id<PWAnnotation> end;
 id <PWLocation> location;
 
 PWDirectionsRequest *request = [[PWDirectionsRequest alloc] initWithLocation:location
