@@ -4,5 +4,5 @@
 - [Routing From Your Current Location](http://www.google.com)
 
 ## Annotations
-- [Showing Building Annotations](http://www.google.com)
+- [Showing Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
 - [Implementing Custom Annotations](http://www.google.com)
