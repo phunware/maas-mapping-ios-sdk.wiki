@@ -1,7 +1,7 @@
 
 ## Routing 
 [Routing Between Points of Interest](http://www.google.com)
+[Routing From Your Current Location](http://www.google.com)
 
-
-## Other
+## Annotations
 [Routing Between Points of Interest](http://www.google.com)
