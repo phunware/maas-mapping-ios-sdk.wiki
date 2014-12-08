@@ -6,3 +6,6 @@
 ## Annotations
 - [Showing Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
 - [Implementing Custom Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Implementing-Custom-Annotations)
+
+## Other
+- [Zoom Workaround](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
