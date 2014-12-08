@@ -9,5 +9,6 @@ In PWMapKit v2.3.0 we introduced a feature to workaround the zoom limitations in
 When the zoom workaround feature is enabled once you reach a certain zoom level the building floor asset will render at 2x resolution and the points of interest will be adjusted to new zoomed coordinates.
 
 ## How Does It Work?
+Since all building assets are vector based we can adjust their scale without any loss in visual fidelity. 
 
 ## Limitations
