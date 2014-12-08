@@ -5,4 +5,4 @@
 
 ## Annotations
 - [Showing Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
-- [Implementing Custom Annotations](http://www.google.com)
+- [Implementing Custom Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Implementing-Custom-Annotations)
