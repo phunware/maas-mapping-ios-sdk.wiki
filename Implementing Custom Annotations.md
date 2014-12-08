@@ -9,9 +9,11 @@ Create a class for your custom annotation that conforms to `PWAnnotationProtocol
 In order to support the zoom workaround for your annotation there a few changes you need to make.
 
 1. Import the zoom workaround header.
+````objective-c
 #import <PWMapKit/PWMapView+ZoomWorkaround.h>
-
+````
 2. Override the coordinate with the following method:
+````objective-c
 - (CLLocationCoordinate2D)coordinate {
     if (self.mapView) {
         return [self.mapView zoomWorkaroundCoordinateFromCoordinate:_coordinate];
@@ -20,3 +22,4 @@ In order to support the zoom workaround for your annotation there a few changes 
         return _coordinate;
     }
 }
+````
