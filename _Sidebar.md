@@ -10,3 +10,4 @@
 ## Other
 - [Zoom Workaround: Usage & Limitations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Zoom-Workaround:-Usage-&-Limitations)
 - [Enabling Blue Dot](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Enabling-Blue-Dot)
+- [Indoor User Tracking Modes](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Indoor-User-Tracking-Modes)
