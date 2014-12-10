@@ -12,3 +12,4 @@
 - [Enabling Blue Dot](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Enabling-Blue-Dot)
 - [Indoor User Tracking Modes](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Indoor-User-Tracking-Modes)
 - [Setting Up Your Map View](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Setting-Up-Your-Map-View)
+- [Zoom Levels: What You Need To Know](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Zoom-Levels:-What-You-Need-To-Know)
