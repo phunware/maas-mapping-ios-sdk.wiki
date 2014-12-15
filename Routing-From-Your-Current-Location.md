@@ -18,7 +18,7 @@ PWDirectionsRequest *request =
 PWDirections *directions = [[PWDirections alloc] initWithRequest:request];
 
 
-__weak __typeof(self) weakSelf = self;
+__unsafe_unretained typeof(self) weakSelf = self;
 
 [directions calculateDirectionsWithCompletionHandler:^(PWDirectionsResponse *response, NSError *error) {
     if (error) {
