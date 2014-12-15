@@ -16,9 +16,9 @@ If you would like to display the user's current location on the map with the cus
 
  **Relevant delegate methods**:
  ```objc
- `-(void) mapViewWillStartLocatingIndoorUser:(PWMapView*)mapView`
- `-(void) mapViewDidStopLocatingIndoorUser:(PWMapView*)mapView`
- `-(void) mapView:(PWMapView *)mapView didUpdateIndoorUserLocation:(PWIndoorLocation*)userLocation`
- `-(void) mapView:(PWMapView *)mapView didFailToLocateIndoorUserWithError:(NSError *)error`
- `-(void) mapView:(PWMapView *)mapView didChangeIndoorUserTrackingMode:(PWIndoorUserTrackingMode)mode animated:(BOOL)animated`
+ -(void) mapViewWillStartLocatingIndoorUser:(PWMapView*)mapView
+ -(void) mapViewDidStopLocatingIndoorUser:(PWMapView*)mapView
+ -(void) mapView:(PWMapView*)mapView didUpdateIndoorUserLocation:(PWIndoorLocation*)userLocation
+ -(void) mapView:(PWMapView*)mapView didFailToLocateIndoorUserWithError:(NSError*)error
+ -(void) mapView:(PWMapView*)mapView didChangeIndoorUserTrackingMode:(PWIndoorUserTrackingMode)mode animated:(BOOL)animated
  ```
