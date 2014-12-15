@@ -1,4 +1,4 @@
-To fetch a route between two points of interest, you should follow these steps:
+To calculate a route between two points of interest, you should follow these steps:
 
  1. Create a `PWDirectionsRequest` object with your start- and endpoints using one of the directions types: `PWDirectionsTypeAccessible` or `PWDirectionsTypeAny`.
  1. Use the request object to then create an instance of `PWDirections`.
