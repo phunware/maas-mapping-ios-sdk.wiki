@@ -7,7 +7,8 @@ To calculate a route between two points of interest, you should follow these ste
 
 
 ```objc
-id<PWAnnotation> startPoint, endPoint;
+id<PWAnnotation> startPoint = ...;
+id<PWAnnotation> endPoint = ...;
 
 PWDirectionsRequest *request =
 [[PWDirectionsRequest alloc] initWithSource:startPoint
@@ -15,6 +16,7 @@ PWDirectionsRequest *request =
                                        type:PWDirectionsTypeAny];
 
 PWDirections *directions = [[PWDirections alloc] initWithRequest:request];
+
 
 __weak __typeof(self) weakSelf = self;
 
