@@ -24,8 +24,8 @@ The following table should illustrate the various use-cases that are available i
 
 |Minimum|Maximum|Shows At Levels|
 |:-----:|:-----:|:-------------:|
-|all|all|All|
-|all|4|All but 5|
-|4|all|4 and 5|
-|1|3|1 through 3|
-|2|2|Only 2|
+| all | all | All |
+| all | 4 | All but 5 |
+| 4 | all | 4 and 5 |
+| 1 | 3 | 1 through 3 |
+| 2 | 2 | Only 2 |
