@@ -1,4 +1,4 @@
-If you would like to display the user's current location on the map with the customary 'pulsing blue dot', simply follow the instructions found here.
+If you would like to display the user's current location on the map with the customary 'pulsating blue dot', simply follow the instructions found here.
 
  1. Instantiate one of the location managers that conforms to the protocol `PWLocationManager`.
  > There are several different location managers provided with the SDK, each having a custom initializer matching its configuration requirements.
