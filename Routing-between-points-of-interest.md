@@ -1,6 +1,6 @@
 To calculate a route between two points of interest, follow these steps:
 
- 1. Create a `PWDirectionsRequest` object with your starting point and endpoints using one of these directions types: `PWDirectionsTypeAccessible` or `PWDirectionsTypeAny`.
+ 1. Create a `PWDirectionsRequest` object with your starting point and end point using one of these directions types: `PWDirectionsTypeAccessible` or `PWDirectionsTypeAny`.
  1. Then, use the request object to create an instance of `PWDirections`.
  1. Invoke the `calculateDirectionsWithCompletionHandler:` method on the directions object and provide a handler block that accepts a valid directions response or an error as arguments.
  1. Once you have a valid response (which may contain multiple routes), plot a provided route on your map using `-[PWMapView plotRoute:]`.
