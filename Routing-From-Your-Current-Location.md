@@ -1,10 +1,9 @@
-To calculate a route between the current location and a point of interest, you should follow these steps:
+To calculate a route between the current location and a point of interest, follow these steps:
 
-1. Create a `PWDirectionsRequest` object with your current location and the destination point of interest using one of the directions types: `PWDirectionsTypeAccessible` or `PWDirectionsTypeAny`.
-1. Use the request object to then create an instance of `PWDirections`.
-1. Invoke the `calculateDirectionsWithCompletionHandler:` method on the directions object and provide a handler block that accepts as arguments a valid directions response or an error.
-1. Once you have a valid response (which may contain mutliple routes) you can simply plot a provided route on your map using `-[PWMapView plotRoute:]`.
-
+1. Create a `PWDirectionsRequest` object with your current location and the destination point of interest using one of these directions types: `PWDirectionsTypeAccessible` or `PWDirectionsTypeAny`.
+1. Use the request object to create an instance of `PWDirections`.
+1. Invoke the `calculateDirectionsWithCompletionHandler:` method on the directions object and provide a handler block that accepts a valid directions response or an error as arguments.
+1. Once you have a valid response (which may contain multiple routes), plot a provided route on your map using `-[PWMapView plotRoute:]`.
 
 ```objc
 id<PWAnnotation> currentLocation = self.mapView.indoorUserLocation;
@@ -30,7 +29,7 @@ __unsafe_unretained typeof(self) weakSelf = self;
 }];
 ```
 
-After you have finished with routing and would like to remove it from the map, you can simply call `cancelRouting` on your map view:
+After you have finished with routing, you can remove it from the map by calling `cancelRouting` on your map view:
 ```objc
 [self.mapView cancelRouting];
 ```
