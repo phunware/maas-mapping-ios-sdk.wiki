@@ -1,1 +1,1 @@
-Welcome to the Mapping SDK Wiki. Please see the sidebar for Wiki Articles
+Welcome to Phunware's Mapping SDK wiki. Please see the righthand sidebar for the list of wiki articles.
