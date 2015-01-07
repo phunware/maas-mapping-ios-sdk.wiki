@@ -1,14 +1,14 @@
-> The terms and values named in this article have been written to be more generic with respect ot the overall mapping solution.  Both the iOS and Android client solutions have their own names for these ideas at the API level.
+> The terms and values used in this article have been genericized with respect to the overall mapping solution.  Both the iOS and Android client solutions have their own names for these ideas at the API level.
 
-In the Phunware mapping solution, the visibility of a point of interest (POI) on a map is determined, in part, by the zoom levels associated with it.  There are two different zoom levels that come into play.  
+In the Phunware mapping solution, the visibility of a point of interest (POI) on a map is determined in part by the zoom levels associated with it. There are two different zoom levels that come into play.  
 
 ### (Minimum) Zoom Level
 
-This value specifies the first level at which a POI will appear when zooming in from extremely far away.  The larger this value is, the farther in one will have to zoom before it apears on the map.  Using a value of "all levels" will show the POI no matter how far one zooms out.
+This value specifies the first level at which a POI will appear when zooming in from extremely far away. The larger this value is, the further in one will have to zoom before it appears on the map. Using a value of "all levels" will show the POI no matter how far one zooms out.
 
 ### Maximum Zoom Level
 
-This value, when specified, indicates the zoom level at which a POI will cease to appear on the map when zooming in.  Using a value of "all levels" means that a POI will never disappear upon continued zooming.
+When specified, this value indicates the zoom level at which a POI will cease to appear on the map when zooming in.  Using a value of "all levels" means that a POI will never disappear upon continued zooming.
 
 The concrete zoom level values correspond to the "camera distances" associated with the zoom levels used in Google Maps.
 
@@ -20,12 +20,12 @@ The concrete zoom level values correspond to the "camera distances" associated w
 | 4 | 18 |
 | 5 | 19 and above |
 
-The following table should illustrate the various use-cases that are available in this type of system.
+The following table illustrates the various use cases available in this type of system.
 
-|Minimum|Maximum|Shows At Levels|
+|Minimum|Maximum|Shows at Levels|
 |:-----:|:-----:|:-------------:|
-| all | all | All |
-| all | 4 | All but 5 |
+| all | all | all |
+| all | 4 | all but 5 |
 | 4 | all | 4 and 5 |
 | 1 | 3 | 1 through 3 |
-| 2 | 2 | Only 2 |
+| 2 | 2 | only 2 |
