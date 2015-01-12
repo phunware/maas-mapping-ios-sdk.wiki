@@ -25,35 +25,21 @@ If you would like to display the user's current location on the map with a pulsa
 
 ### Blue Dot Smoothing
 
-In order to provide a better user experience while tracking the user location, there are a few other customizable features that are enabled by default.  These include location interpolation and route snapping.
-
-#### Location Interpolation
-
-When the user location changes, instead of moving the blue dot in one large motion, the user's position is displayed at intermediate points to provide a smoother animation in the UI.
-
-Location interpolation is enabled by default, but this feature can be turned off by setting the `usesLocationInterpolation` property on `PWMapView`:
-
-```objc
-self.mapView.usesLocationInterpolation = NO;
-```
+In order to provide a better user experience while tracking the user location, the user position can be "smoothed" by enabling the map view's `blueDotSmoothingEnabled` flag.
 
 
 #### Snap-To-Route
 
-If the user location is being displayed while in routing mode, then the location will be "snapped" to the nearest point on the displayed route.  This feature is also optional and is turned on by default.
-
-In order to prevent the route-snapping behavior, one must set the `usesRouteSnapping` property on `PWMapView`:
-
-```objc
-self.mapView.usesRouteSnapping = NO;
-```
-
-Additionally, the "snapping tolerance" can be adjusted as needed by modifying the `routeSnappingTolerance` property on `PWMapView` using several built-in values.  The default value of `PWRouteSnapperToleranceNormal` is used with the tolerance factor specified in the table below:
+If the user location is being displayed while in routing mode, then the location will be "snapped" to the nearest point on the displayed route.  This feature is optional but is turned on by default.  When snapping is turned on, the "snapping tolerance" can be adjusted as needed by using one of the predefined tolerance levels.  Below are the valid values for the `routeSnappingTolerance` property on `PWMapView`:
 
 | Tolerance | Factor |
 |:---------:|:------:|
-| PWRouteSnapperToleranceSmall | 1.0 |
-| PWRouteSnapperToleranceNormal | 1.5 |
-| PWRouteSnapperToleranceLarge | 2.0 |
+| PWRouteSnappingOff | Snapping is turned off completely |
+| PWRouteSnappingToleranceNormal | 1.0 |
+| PWRouteSnappingToleranceMedium | 1.5 |
+| PWRouteSnappingToleranceHigh | 2.0 |
+
 
 When determining whether a user location is close enough to a route point or segment to snap, the tolerance factors above are applied to the reported or calculated horizontal accuracy of the user position.  If the horizontal accuracy multiplied by the tolerance factor is less than or equal to the distance to the route, then the location is snapped.
+
+When route snapping starts or stops, there are delegate callbacks indicating those events.
