@@ -25,7 +25,7 @@ If you would like to display the user's current location on the map with a pulsa
 
 ### Blue Dot Smoothing
 
-In order to provide a better user experience while tracking the user location, the user position can be "smoothed" by enabling the map view's `blueDotSmoothingEnabled` flag.
+In order to provide a better user experience while tracking the user location, the user position can be "smoothed" by enabling the map view's `blueDotSmoothingEnabled` flag.  This flag is enabled by default, so you don't need to do anything to get this behavior out-of-the-box.
 
 
 #### Snap-To-Route
