@@ -25,10 +25,10 @@ If you would like to display the user's current location on the map with a pulsa
 
 ### Blue Dot Smoothing
 
-In order to provide a better user experience while tracking the user location, the user position can be "smoothed" by enabling the map view's `blueDotSmoothingEnabled` flag.  This flag is enabled by default, so you don't need to do anything to get this behavior out-of-the-box.
+In order to provide a better user experience while tracking the user location, the user position can be "smoothed" by enabling the map view's `blueDotSmoothingEnabled` flag.  This feature works by calculating a rolling average location from the reported locations and by then interpolating locations between changes in that average.  This flag is enabled by default, so you don't need to do anything to get this behavior out-of-the-box.
 
 
-#### Snap-To-Route
+### Snap-To-Route
 
 If the user location is being displayed while in routing mode, then the location will be "snapped" to the nearest point on the displayed route.  This feature is optional but is turned on by default.  When snapping is turned on, the "snapping tolerance" can be adjusted as needed by using one of the predefined tolerance levels.  Below are the valid values for the `routeSnappingTolerance` property on `PWMapView`:
 
