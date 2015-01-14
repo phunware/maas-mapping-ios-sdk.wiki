@@ -1,6 +1,7 @@
 In order to support a user "dropping a pin" on the map, the following steps should be followed:
 
-1. Declare a private property to hold any dropped pin as an annotation.
+#### Pin Property
+Declare a property to hold a dropped pin as an annotation.
 
 ```objc
 @interface MyViewController ()
@@ -10,7 +11,8 @@ In order to support a user "dropping a pin" on the map, the following steps shou
 @end
 ```
 
-2. Add a long press gesture recognizer to your map view in the storyboard or XIB where it resides.  If you are not using Interface Builder, you can add code similar to the following to your view controller's `viewDidLoad` method:
+#### Gesture Recognizer
+Add a long press gesture recognizer to your map view in the storyboard or XIB where it resides.  If you are not using Interface Builder, you can add code similar to the following to your view controller's `viewDidLoad` method:
 
 ```objc
 UILongPressGestureRecognizer *pinDropRecognizer =
@@ -18,7 +20,8 @@ UILongPressGestureRecognizer *pinDropRecognizer =
 [self.mapView addGestureRecognizer:pinDropRecognizer];
 ```
 
-3. Define an action method on your view controller that is called whenever the user performs a tap-and-hold on your map view.  This method makes sure that the correct recognizer is being used.  It then converts the point touched on the map into point annotation that is added to the map view.
+#### Dropping Action
+Define an action method on your view controller that is called whenever the user performs a tap-and-hold on your map view.  This method makes sure that the correct recognizer is being used.  It then converts the point touched on the map into point annotation that is added to the map view.
 
 ```objc
 - (void)dropPin:(id)sender {
@@ -43,7 +46,8 @@ UILongPressGestureRecognizer *pinDropRecognizer =
 }
 ```
 
-4. Once the dropped pin and a destination location have been created, the standard direction-requesting methodology is used.  This could be driven by a POI selection, button tap or other mechanism.
+#### Getting Directions
+Once the dropped pin and a destination location have been created, the standard direction-requesting methodology is used.  This could be driven by a POI selection, button tap or other mechanism.
 
 ```objc
 - (void)routeFromDroppedPinToLocation:(id<PWAnnotationProtocol>)destination {
