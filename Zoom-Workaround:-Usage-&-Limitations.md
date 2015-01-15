@@ -6,7 +6,7 @@ When the zoom workaround feature is enabled, zooming into the map to the furthes
 
 ### Usage
 
-This feature can be enabled with a single call to the `PWMapKit` class and can be reversed at any time. Place the following line of code somewhere in your app delegate, view controller or other suitable location.
+This feature can be enabled with a single call to the `PWMapKit` class and can be reversed at any time. Place the following line of code somewhere in your app delegate, view controller or other suitable location:
 
 ```objc
 [PWMapKit setShouldUseZoomWorkaround:YES];
