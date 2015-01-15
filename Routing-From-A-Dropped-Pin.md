@@ -1,7 +1,7 @@
-In order to support a user "dropping a pin" on the map, the following steps should be followed:
+In order to support a user "dropping a pin" on the map, follow these steps:
 
 #### Pin Property
-Declare a property to hold a dropped pin as an annotation.
+Declare a property to hold a dropped pin as an annotation:
 
 ```objc
 @interface MyViewController ()
@@ -12,7 +12,7 @@ Declare a property to hold a dropped pin as an annotation.
 ```
 
 #### Gesture Recognizer
-Add a long press gesture recognizer to your map view in the storyboard or XIB where it resides.  If you are not using Interface Builder, you can add code similar to the following to your view controller's `viewDidLoad` method:
+Add a long-press gesture recognizer to your map view in the storyboard or XIB where it resides.  If you are not using Interface Builder, you can add code similar to the following to your view controller's `viewDidLoad` method:
 
 ```objc
 UILongPressGestureRecognizer *pinDropRecognizer =
@@ -65,10 +65,10 @@ Once the dropped pin and a destination location have been created, the standard 
 
     [directions calculateDirectionsWithCompletionHandler:^(PWDirectionsResponse *response, NSError *error) {
         if (!error) {
-            //  Handle successful calculation of directions
+            //  Handle successful calculation of directions.
         }
         else {
-            //  Handle unsuccessful calculation of directions
+            //  Handle unsuccessful calculation of directions.
         }
     }];
 }
