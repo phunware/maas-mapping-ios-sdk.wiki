@@ -10,7 +10,7 @@ In order to support the zoom workaround for your annotation, there a few changes
 ````objective-c
 #import <PWMapKit/PWMapView+ZoomWorkaround.h>
 ````
-2) Override the coordinate with the following method.
+2) Override the coordinate with the following method:
 ````objective-c
 - (CLLocationCoordinate2D)coordinate {
     if (self.mapView) {
