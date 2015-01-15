@@ -5,7 +5,7 @@ Instead of using the system-provided `userTrackingMode` on `MKMapView`, you shou
 
 These tracking modes correspond to the system-provided modes.
 
-**Example**
+###Example
 ```objc
 self.mapView.indoorUserTrackingMode = PWIndoorUserTrackingModeFollowWithHeading;
 ```
