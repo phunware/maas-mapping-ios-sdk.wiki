@@ -9,7 +9,7 @@ Valid endpoints include:
 
 - Points of interest for the current building that are contained in the PWMapView's `buildingAnnotations` property.
 - The current user location, if known, which is stored in PWMapView's `indoorUserLocation` property.
-- Any custom location (such as a [pin drop](Creating a route endpoint from a dropped pin)) as long as it conforms to the simple `PWDirectionsWaypointProtocol` interface.
+- Any custom location (such as a "dropped pin") as long as it conforms to the simple `PWDirectionsWaypointProtocol` interface.
 
 ```objc
 @protocol PWDirectionsWaypointProtocol <NSObject>
