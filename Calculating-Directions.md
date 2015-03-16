@@ -1,15 +1,15 @@
-Calculating indoor routes simply requires creating a `PWDirections` object by providing a pair of endpoints and, optionally, an accessibility requirement, and then asking that object to perform the calculation.
+Calculating indoor routes requires the creation of a `PWDirections` object (by providing a pair of endpoints and an optional accessibility requirement), then a request for that object to perform the calculation.
 
 
 #### Route Endpoints
 
-Indoor directions can be calculated using any combination of point of interest, custom map point and user location.  Only two points should be provided.  If more than two points are provided, the first and last points will be used as the route enpoints and any additional points will be ignored.
+Indoor directions can be calculated using any combination of points of interest, custom map points and user locations. Only two points should be provided. If more than two points are provided, the first and last points will be used as the route endpoints and additional points will be ignored.
 
 Valid endpoints include:
 
-- Points of interest for the current building that are contained in the PWMapView's `buildingAnnotations` property.
-- The current user location, if known, which is stored in PWMapView's `indoorUserLocation` property.
-- Any custom location (such as a "dropped pin") as long as it conforms to the simple `PWDirectionsWaypointProtocol` interface.
+- points of interest for the current building contained in PWMapView's `buildingAnnotations` property
+- the current user location (if known), stored in PWMapView's `indoorUserLocation` property
+- any custom location (such as a "dropped pin") conforming to the simple `PWDirectionsWaypointProtocol` interface
 
 ```objc
 @protocol PWDirectionsWaypointProtocol <NSObject>
@@ -23,7 +23,7 @@ Valid endpoints include:
 
 #### Routing Options
 
-If provided, an instance of `PWDirectionsOptions` is used in route calculation to restrict the types of routes that should be returned.  Options for route calculation are currently limited to the ability to require any calculated route to be accessible.
+If provided, `PWDirectionsOptions` is used during the calculation of a route to restrict the types of routes that should be returned. Route calculation options currently include only the ability to specify an accessibility requirement.
 
 ```objc
 @interface PWDirectionsOptions : NSObject <NSCopying>
@@ -34,7 +34,7 @@ If provided, an instance of `PWDirectionsOptions` is used in route calculation t
 ```
 
 
-#### Creating the Directions object
+#### Creating the Directions Object
 
 ```objc
 PWBuildingAnnotation *pointOfInterest = ...;
@@ -50,7 +50,7 @@ PWDirections *directions =
 
 #### Route Calculation
 
-Routes can be calculated either synchronously or asynchronously.  Using either path, a successful calculation will result in the setting of the `route` property on the directions object.  If calculation fails, no route will be produced.  When called asynchronously with a completion handler, an error is made available if needed.  After a successful calculation, the resulting route can be plotted on the map use `PWMapView`'s `-plotRoute:` method.
+Routes can be calculated synchronously or asynchronously. Successful route calculation (using either method) will set the `route` property on the directions object. Unsuccessful route calculation will produce no routes. When called asynchronously with a completion handler, an error is made available, if needed. After a successful calculation, the resulting route can be plotted on the map using `PWMapView`'s `-plotRoute:` method.
 
 Synchronous call:
 
@@ -62,7 +62,7 @@ if (directions.route) {
 }
 ```
 
-With an asynchronous calculation, successful operations will produce the route in two places: the directions object's `route` property and the handler's `PWDirectionsResponse` object's `routes` array property.  Either can be used for further processing.  An unsuccessful operation will not populate either with routes and will return an error to the handler.
+With an asynchronous calculation, successful operations will produce the route in two places: the directions object's `route` property and the handler's `PWDirectionsResponse` object's `routes` array property. Either can be used for further processing. An unsuccessful operation will not populate either with routes and will return an error to the handler.
 
 Asynchronous call:
 
