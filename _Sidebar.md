@@ -1,9 +1,9 @@
 
 ## Routing
-- [Calculating Directions](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Calculating-Directions.md)
+- [Calculating Directions](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Calculating-Directions)
 
 ## Annotations
-- [Showing Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
+- [Focusing On Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Focusing-On-Building-Annotations)
 - [Implementing Custom Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Implementing-Custom-Annotations)
 
 ## Other
