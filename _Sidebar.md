@@ -1,8 +1,6 @@
 
-## Routing 
-- [Routing Between Points of Interest](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Routing-between-points-of-interest)
-- [Routing from Your Current Location](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Routing-From-Your-Current-Location)
-- [Routing from a Dropped Pin](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Routing-From-A-Dropped-Pin)
+## Routing
+- [Calculating Directions](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Calculating-Directions.md)
 
 ## Annotations
 - [Showing Building Annotations](https://github.com/phunware/maas-mapping-ios-sdk/wiki/Showing-Building-Annotations)
