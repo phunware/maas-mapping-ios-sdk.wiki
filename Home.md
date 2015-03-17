@@ -1,1 +1,1 @@
-Welcome to Phunware's Mapping SDK how-to section (iOS). Please see the righthand sidebar for the list of wiki articles.
+Welcome to Phunware's Mapping SDK how-to section (iOS). Please find documentation and how-to articles in the [Phunware Developer Portal](https://developer.phunware.com/pages/viewpage.action?pageId=1115516).
