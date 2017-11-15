@@ -35,7 +35,7 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 *DEPRECATED*
 
 1. The `[PWBuilding buildingWithIdentifier:usingCache:completion:]`, you can use `[PWBuilding buildingWithIdentifier:completion:]` instead.
-2. The `[PWBuilding getFloorByFloorId:]` is deprecated and use `[PWBuilding floorById:]` instead.
+2. The `[PWBuilding getFloorByFloorId:]`, you can use `[PWBuilding floorById:]` instead.
 
 ## PWPointOfInterest
 
