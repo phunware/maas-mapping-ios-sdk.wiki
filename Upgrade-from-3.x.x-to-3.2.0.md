@@ -5,8 +5,13 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 ***IMPORTANT***
 
 1. The `PWMapView.userLocation` will not be user's indoor location, you can use `PWMapView.indoorUserLocation` instead.
-
 2. The `[PWMapViewDelegate mapView: didChangeUserTrackingMode:]` will not deliver tracking mode changes, you can use `[PWMapViewDelegate mapView: didChangeIndoorUserTrackingMode:]` instead. 
+
+*ADDED*
+
+1. The `[PWMapViewDelegate mapView: didChangeIndoorUserTrackingMode:]`, it's a replacement of `[PWMapViewDelegate mapView: didChangeTrackingMode:]`
+2. The `[PWMapViewDelegate mapViewWillSetCameraAfterLoadingBuilding:]`, it's using for setting an initial map region to display.
+3. The `[PWMapViewDelegate mapViewWillSetInitialFloor:]`, it's using for setting an initial floor to display.
 
 *DEPRECATED*
 
@@ -19,9 +24,27 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 7. The `[PWMapView selectPointOfInterest:] animated:`, you can use `[PWMapView selectAnnotations: animated:]` instead.
 8. The method `[PWMapView deselectPointOfInterest:] animated:`, you can use `[PWMapView deselectAnnotations: animated:]` instead.
 9. The method `[PWMapView startUpdatingHeading]` and `[PWMapView stopUpdatingHeading]`, you can create your own `CLLocationManager` to get heading update.
+10. The `[PWMapView setFloor:]`, you can use `PWMapView.currentFloor` instead.
 
 *REMOVED*
 
-1. The `[PWMapView setFloor:]` is removed, you can use `PWMapView.currentFloor` instead.
+1. Long press on the map to drop a pin will no longer work and the `PWMapView.customLocation` is removed, but you can simply add it with `UILongPressGestureRecognizer` by yourself.
 
-2. Long press on the map to drop a pin will no longer work and the `PWMapView.customLocation` is removed, but you can simply add it with `UILongPressGestureRecognizer` by yourself.
+## PWBuilding
+
+*DEPRECATED*
+
+1. The `[PWBuilding buildingWithIdentifier:usingCache:completion:]`, you can use `[PWBuilding buildingWithIdentifier:completion:]` instead.
+2. The `[PWBuilding getFloorByFloorId:]` is deprecated and use `[PWBuilding floorById:]` instead.
+
+## PWPointOfInterest
+
+*Added*
+
+1. The `PWPointOfInterest.imageURL`, it's an optional replacement of `image`.
+
+## PWCustomLocation (deprecated)
+
+This class is deprecated, you can use `PWUserLocation` instead.
+
+
