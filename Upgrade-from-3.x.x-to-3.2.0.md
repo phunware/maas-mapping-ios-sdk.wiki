@@ -1,5 +1,19 @@
 Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all the methods like `MKMapView` does, from v3.2.0 `PWMapView` is changed to be subclass of `MKMapView` and you can use all the methods and delegate callbacks that `MKMapView` has, as well as some convenient property, method and delegate callback added, changed or removed.
 
+# Upgrade Steps
+
+1. Open the `Podfile` from your project and change PWMapKit include as `pod 'PWMapKit', '3.2.0'`, then run `pod update` in the Terminal to update the framework.
+
+2. Search for `.userLocation` in whole project and replace the PWMapView`.userLocation` with PWMapView`.indoorUserLocation`.
+
+3. Search for `.floor` in whole project and replace the PWMapView`.floor` with PWMapView`.currentFloor`.
+
+4. Search for `didChangeUserTrackingMode` in whole project and replace PWMapViewDelegate.`mapView:didChangeUserTrackingMode:` with PWMapViewDelegate.`mapView: didChangeIndoorUserTrackingMode:`.
+
+5. Optional - replace the deprecated stuff according the change detail as below.
+
+# Change Detail
+
 ## PWMapView
 
 ***IMPORTANT***
@@ -15,7 +29,7 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 
 *DEPRECATED*
 
-1. The `PWMapView.zoomLevel`.
+1. The `PWMapView.zoomLevel`, you can use `PWMapView.region` or `PWMapView.visibleMapRect` instead.
 2. The `[PWMapView getFloorByFloorId:]`, you can use `[PWMapView floorById:]` replace.
 3. The `[PWMapView setCenterCoordinate: zoomLevel: animated:]`, you can use any of`[PWMapView setCamera: animated:]`, `[PWMapView setRegion: animated:]`, `[PWMapView setVisibleMapRect: animated:]` or `[PWMapView setVisibleMapRect: edgePadding: animated:]` instead.
 4. The `[PWMapView navigateToCustomLocation:]` and `[PWMapView navigateToPointOfInterest:]`, you can use `[PWMapView setCamera:animated:]` or `[PWMapView setCenter:animated:]` instead.
