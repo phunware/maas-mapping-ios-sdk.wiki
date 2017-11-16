@@ -12,6 +12,12 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 
 5. Optional - replace the deprecated stuff according the change detail as below.
 
+# New
+
+1. Set initial(or default) floor for the map via its delegate callback `[PWMapViewDelegate mapViewWillSetInitialFloor:]`.
+
+2. Set initial display region for the map via its delegate callback `[PWMapViewDelegate mapViewWillSetCameraAfterLoadingBuilding:]`.
+
 # Change Detail
 
 ## PWMapView
