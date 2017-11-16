@@ -4,6 +4,6 @@ Answer:
 ### How to debug if blue dot is not shown?
 Answer:
 
-### How blue dot works with different tracking mode?
+### How blue dot works with tracking modes?
 Answer:
 
