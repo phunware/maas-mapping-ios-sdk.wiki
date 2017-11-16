@@ -1,4 +1,4 @@
-Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all the methods like `MKMapView` does, from v3.2.0 `PWMapView` is changed to be subclass of `MKMapView` and you can use all the methods and delegate callbacks that `MKMapView` has, as well as some convenient property, method and delegate callback added, changed or removed.
+Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all the functions and properties like `MKMapView` does, from v3.2.0 `PWMapView` is changed to be subclass of `MKMapView` and you can use all the functions and properties that `MKMapView` has, as well as some convenient ones for indoor features.
 
 # Upgrade Steps
 
