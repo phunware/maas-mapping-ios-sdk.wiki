@@ -10,7 +10,9 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 
 4. Search for `didChangeUserTrackingMode` in whole project and replace PWMapViewDelegate.`mapView:didChangeUserTrackingMode:` with PWMapViewDelegate.`mapView: didChangeIndoorUserTrackingMode:`.
 
-5. Optional - replace the deprecated stuff according the change detail as below.
+5. The `PWMapView.currentRoute` is changed to `readonly`, remove your code of setting `currentRoute`.
+
+6. Optional - replace the deprecated stuff according the change detail as below.
 
 # New
 
@@ -26,6 +28,7 @@ Before v3.2.0 the `PWMapView` is a subclass of `UIView` and provides almost all 
 
 1. The `PWMapView.userLocation` will not be user's indoor location, you can use `PWMapView.indoorUserLocation` instead.
 2. The `[PWMapViewDelegate mapView: didChangeUserTrackingMode:]` will not deliver tracking mode changes, you can use `[PWMapViewDelegate mapView: didChangeIndoorUserTrackingMode:]` instead. 
+3. The `PWMapView.currentRoute` is changed to `readonly`.
 
 *ADDED*
 
