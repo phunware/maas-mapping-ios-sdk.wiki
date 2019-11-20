@@ -1,1 +1,1 @@
-Welcome to Phunware's Mapping SDK how-to section (iOS). Please find documentation and how-to articles in the [Phunware Developer Portal](https://docs.phunware.com).  Training materials are also available at [Phunware Training Portal](https://training.phunware.com)
+Please find documentation and how-to articles in the [Phunware Developer Portal](https://docs.phunware.com).  Training materials are also available at [Phunware Training Portal](https://training.phunware.com)
